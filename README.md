@@ -1,62 +1,111 @@
 # 👋 Hi, I'm Ishika Rana
 
-🎓 First-Year Student | 💻 Aspiring Software Developer  
-Passionate about building, learning, and improving every day.
+🎓 Second-Year B.Tech CSE (AI) Student at Amrita Vishwa Vidyapeetham, Chennai  
+💻 AI | Software Development | Problem Solving | Machine Learning
 
 ---
 
-## 🌟 About Me
-I am a first-year student exploring the world of programming and development.  
-I enjoy solving problems, building projects, and continuously improving my skills.
+# 🚀 About Me
 
-- 🌱 Currently learning: Data Structures & Algorithms (DSA)
-- 💡 Interested in: Web Development & Problem Solving
-- 🎯 Goal: Become a skilled software engineer
+I'm a second-year Computer Science student specializing in Artificial Intelligence with a passion for building intelligent software systems.
 
----
+I enjoy solving challenging problems, exploring AI technologies, designing scalable applications, and continuously learning new technologies.
 
-## 🛠️ Skills
-
-### 💻 Programming Languages
-- Java ☕
-- C 🔵
-
-### 🌐 Web Development
-- HTML 🧱
-- CSS 🎨
+- 🌱 Currently learning AI Engineering, LLMs, System Design, and DSA
+- 💡 Interested in Artificial Intelligence, Backend Development, and Machine Learning
+- 🏆 Participated in AI Hackathons
+- 🎯 Goal: Build impactful AI products and become an AI Software Engineer
 
 ---
 
-## 📚 Currently Learning
-- Data Structures & Algorithms (DSA)
-- Problem-solving techniques
-- Git & GitHub
+# 🛠️ Tech Stack
+
+## Programming Languages
+- Java
+- Python
+- C
+
+## AI & Machine Learning
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Large Language Models (LLMs)
+- Prompt Engineering
+
+## Web Development
+- HTML
+- CSS
+
+## Tools & Technologies
+- Git
+- GitHub
+- VS Code
+- Py Charm
+- Jupyter Notebook
 
 ---
 
-## 🚀 Projects
-Here are some of my projects:
+# 📚 Currently Learning
+- Data Structures & Algorithms
+- Machine Learning
+- Generative AI
+- Backend Development
+- System Design
+---
 
-- 🔹 Beginner friendly  Portfolio Website  
-- 🔹 Basic Web Projects (HTML, CSS)  
+# 🚀 Featured Projects
 
-👉 More coming soon...
+### 🤖 WhatsApp AI Notification Router
+An intelligent notification routing system that classifies WhatsApp messages into:
+- 🔴 Notify Now
+- 🟡 Notify Later
+- ⚪ Mute
+
+Features:
+- Hybrid Rule Engine + LLM Architecture
+- Confidence-based Routing
+- Message Importance Classification
+- Structured Prompt Engineering
+- API Integration
 
 ---
 
-## 📈 Goals
-- Improve problem-solving skills
-- Build real-world projects
-- Learn advanced Java and backend development
-- Contribute to open-source
+### 🎬 Movie Recommendation System
+A recommendation engine using movie metadata and similarity-based filtering.
+
+Features:
+- Content-Based Recommendation
+- TMDB Dataset
+- Personalized Suggestions
 
 ---
 
-## 🤝 Connect With Me
-- GitHub: https://github.com/ishika0438 
-- LinkedIn: https://www.linkedin.com/in/ishika-rana-654516374/
+### 🌐 Portfolio Website
+Responsive personal portfolio built using HTML and CSS.
 
 ---
 
-## ⭐ Fun Fact
-I believe consistency beats talent 🚀
+# 🎯 Goals for 2026
+
+- Solve 150+ DSA problems
+- Build production-ready AI applications
+- Learn Deep Learning
+- Contribute to Open Source
+---
+
+# 🤝 Connect With Me
+
+📧 Email: ishikarana0403@gmail.com
+
+💼 LinkedIn  
+https://www.linkedin.com/in/ishika-rana-654516374/
+
+💻 GitHub  
+https://github.com/ishika0438
+
+---
+
+# ⚡ Fun Fact
+
+> "Consistency compounds. Every small improvement today becomes a big achievement tomorrow."
