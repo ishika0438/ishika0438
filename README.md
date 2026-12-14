@@ -71,29 +71,6 @@ Features:
 
 ---
 
-### 🎬 Movie Recommendation System
-A recommendation engine using movie metadata and similarity-based filtering.
-
-Features:
-- Content-Based Recommendation
-- TMDB Dataset
-- Personalized Suggestions
-
----
-
-### 🌐 Portfolio Website
-Responsive personal portfolio built using HTML and CSS.
-
----
-
-# 🎯 Goals for 2026
-
-- Solve 150+ DSA problems
-- Build production-ready AI applications
-- Learn Deep Learning
-- Contribute to Open Source
----
-
 # 🤝 Connect With Me
 
 📧 Email: ishikarana0403@gmail.com
